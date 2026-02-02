@@ -3,116 +3,230 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portofolio Putra Wijaya</title>
+  <title>Portofolio - Putra Wijaya</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
   <style>
+    :root {
+      --primary-color: #004080;
+      --secondary-color: #f4f7f6;
+      --text-color: #333;
+      --bg-card: #ffffff;
+      --accent-color: #e0e0e0;
+    }
+
     body {
-      font-family: Arial, sans-serif;
+      font-family: 'Poppins', sans-serif;
       margin: 0;
       padding: 0;
+      background-color: var(--secondary-color);
+      color: var(--text-color);
       line-height: 1.6;
-      background-color: #f2f2f2;
-      color: #333;
     }
+
+    a {
+      text-decoration: none;
+      color: var(--primary-color);
+      transition: 0.3s;
+    }
+
     header {
-      background-color: #003366;
+      background: linear-gradient(135deg, #003366 0%, #00509e 100%);
       color: white;
-      padding: 40px 20px;
+      padding: 60px 20px;
       text-align: center;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
     }
+
     header img {
-      width: 160px;
-      height: 160px;
+      width: 150px;
+      height: 150px;
       object-fit: cover;
-      border-radius: 100%;
-      border: 4px solid white;
-      margin-bottom: 20px;
+      border-radius: 50%;
+      border: 5px solid rgba(255, 255, 255, 0.3);
+      margin-bottom: 15px;
     }
+
     .container {
       max-width: 900px;
-      margin: auto;
-      padding: 20px;
+      margin: -40px auto 40px;
+      padding: 0 20px;
     }
+
+    .card {
+      background: var(--bg-card);
+      padding: 30px;
+      margin-bottom: 25px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      border-left: 5px solid var(--primary-color);
+    }
+
     h2 {
-      color: #003366;
-      border-bottom: 2px solid #003366;
-      padding-bottom: 5px;
+      color: var(--primary-color);
+      margin-top: 0;
+      font-size: 1.4rem;
+      border-bottom: 1px solid var(--accent-color);
+      padding-bottom: 10px;
+      margin-bottom: 20px;
     }
-    ul {
-      padding-left: 20px;
+
+    .experience-item {
+      margin-bottom: 25px;
+      padding-bottom: 15px;
+      border-bottom: 1px dashed var(--accent-color);
     }
-    .section {
-      margin-bottom: 40px;
+
+    .experience-item:last-child {
+      border-bottom: none;
     }
+
+    .job-title {
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: #222;
+      display: block;
+    }
+
+    .company-name {
+      color: var(--primary-color);
+      font-weight: 500;
+    }
+
+    .job-date {
+      font-size: 0.85rem;
+      color: #d9534f; /* Warna sedikit berbeda untuk menonjolkan periode */
+      font-weight: 600;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .job-desc {
+      margin: 10px 0;
+      padding-left: 18px;
+    }
+
+    .job-desc li {
+      margin-bottom: 5px;
+      font-size: 0.95rem;
+    }
+
+    .skills-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-tag {
+      background-color: #eef4fa;
+      color: var(--primary-color);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
     footer {
       text-align: center;
-      padding: 20px;
-      background: #003366;
-      color: white;
+      padding: 30px;
+      background: #333;
+      color: #aaa;
+      font-size: 0.9rem;
     }
-    a {
-      color: #003366;
+
+    @media (max-width: 600px) {
+      .container { margin-top: -30px; }
+      header h1 { font-size: 1.6rem; }
     }
   </style>
 </head>
 <body>
+
   <header>
-    <img src="foto-putra.png" alt="Foto Profil Putra Wijaya" />
+    <img src="foto-putra.png" alt="Foto Putra Wijaya">
     <h1>Putra Wijaya Tua Tamba</h1>
     <p>Mahasiswa Sistem Informasi | UI/UX & Data Enthusiast</p>
   </header>
 
-  <div class="container">
-    <div class="section">
-      <h2>Tentang Saya</h2>
-      <p>Saya adalah mahasiswa aktif di Universitas Bina Sarana Informatika jurusan Sistem Informasi dengan minat dalam pengembangan UI/UX, data, dan teknologi. Saya memiliki semangat belajar tinggi dan siap berkontribusi dalam dunia profesional.</p>
-    </div>
+  <main class="container">
+    
+    <section class="card">
+      <h2><i class="fas fa-user-circle"></i> Tentang Saya</h2>
+      <p>Mahasiswa Sistem Informasi di Universitas Bina Sarana Informatika dengan fokus pada pengembangan UI/UX dan analisis data. Memiliki pengalaman magang di PT Kumagai Wika Jaya JV dalam divisi Public Relations, di mana saya mengasah kemampuan koordinasi pemangku kepentingan dan administrasi digital. Berkomitmen untuk menerapkan solusi teknologi informasi yang efisien untuk mendukung tata kelola administrasi.</p>
+    </section>
 
-    <div class="section">
-      <h2>Pendidikan</h2>
-      <p><strong>Universitas Bina Sarana Informatika</strong> (2022–Sekarang)<br/>S1 Sistem Informasi — IPK: 3.16</p>
-    </div>
+    <section class="card">
+      <h2><i class="fas fa-briefcase"></i> Pengalaman Kerja & Magang</h2>
+      
+      <div class="experience-list">
+        <div class="experience-item">
+          <span class="job-title">Magang Divisi Public Relations</span>
+          <span class="company-name">PT. Kumagai Wika Jaya Joint Venture</span>
+          <span class="job-date">26 September 2025 – 24 Desember 2025</span>
+          <ul class="job-desc">
+            <li><strong>Mengelola Administrasi Proyek:</strong> Melakukan pengecekan dan verifikasi dokumen monitoring Persil Pipe Paket 2 & 3 guna memastikan keakuratan data distribusi dan teknis di lapangan.</li>
+            <li><strong>Pengembangan Media Digital:</strong> Merancang dan membangun website khusus stakeholder untuk divisi public relations sebagai pusat informasi proyek bagi pihak terkait.</li>
+            <li><strong>Kegiatan Sosialisasi:</strong> Terlibat aktif dalam kegiatan sosialisasi proyek di tingkat RT, RW, Kelurahan, Kecamatan untuk membangun pemahaman publik dan meminimalisir konflik sosial.</li>
+            <li><strong>Kegiatan Koordinasi:</strong> Mengikuti rapat koordinasi berkala dengan pihak terkait (pemerintah setempat dan tokoh masyarakat) untuk sinkronisasi rencana kerja dan penanganan isu lapangan.</li>
+            <li><strong>Manajemen Data:</strong> Melakukan update data monitoring secara berkala untuk menyajikan laporan progress yang aktual bagi manajemen dan tim divisi.</li>
+          </ul>
+        </div>
 
-    <div class="section">
-      <h2>Pengalaman</h2>
-      <ul>
-        <li>
-          <strong>PT. CIPTA PRIMA UTAMA</strong> – Operator Assembly (Jan–Jul 2021)<br/>
-          Bertanggung jawab merakit produk, membaca dokumen teknis, menjaga kualitas, dan mengoperasikan peralatan produksi.
-        </li>
-        <li>
-          <strong>PT. ESTU KARYA UTAMA GRAFIKA</strong> – Operator Mesin Percetakan (Mei–Okt 2023)<br/>
-          Menyiapkan dan mengoperasikan mesin cetak, memelihara kualitas hasil cetakan, dan memastikan kepatuhan keselamatan kerja.
-        </li>
-      </ul>
-    </div>
+        <div class="experience-item">
+          <span class="job-title">Operator Mesin Percetakan</span>
+          <span class="company-name">PT. Estu Karya Utama Grafika</span>
+          <span class="job-date">Mei 2023 – Oktober 2023</span>
+          <p style="font-size: 0.95rem;">Menyiapkan dan mengoperasikan mesin cetak, memelihara kualitas hasil cetakan, dan memastikan kepatuhan keselamatan kerja.</p>
+        </div>
 
-    <div class="section">
-      <h2>Keahlian</h2>
-      <p>Microsoft Word, Excel, PowerPoint, Python, Figma, HTML, CSS, UI/UX Design, Canva</p>
-    </div>
+        <div class="experience-item">
+          <span class="job-title">Operator Assembly</span>
+          <span class="company-name">PT. Cipta Prima Utama</span>
+          <span class="job-date">Januari 2021 – Juli 2021</span>
+          <p style="font-size: 0.95rem;">Bertanggung jawab merakit produk, membaca dokumen teknis, menjaga kualitas, dan mengoperasikan peralatan produksi.</p>
+        </div>
+      </div>
+    </section>
 
-    <div class="section">
-      <h2>Portofolio</h2>
-      <ul>
-        <li><strong>UI/UX Aplikasi Manajemen Tugas Mahasiswa</strong> (2024) – Desain tampilan aplikasi mobile menggunakan Figma.</li>
-        <li><strong>Website Portofolio Pribadi</strong> (2025) – Website personal statis menggunakan HTML dan CSS.</li>
-        <li><strong>Dashboard Penjualan Simulasi</strong> (2024) – Visualisasi data penjualan menggunakan Excel & Python.</li>
-      </ul>
-    </div>
+    <section class="card">
+      <h2><i class="fas fa-graduation-cap"></i> Pendidikan</h2>
+      <div class="experience-item">
+        <span class="job-title">Universitas Bina Sarana Informatika</span>
+        <span class="job-date">2022 – Sekarang</span>
+        <p>S1 Sistem Informasi</p>
+      </div>
+    </section>
 
-    <div class="section">
-      <h2>Kontak</h2>
-      <p>Email: <a href="mailto:putrawijayatua@gmail.com">putrawijayatua@gmail.com</a><br/>
-         WA: +62 89524936199<br/>
-         LinkedIn: <a href="https://www.linkedin.com/in/putra-wijaya-tua-tamba-266338220/" target="_blank">Profil LinkedIn</a><br/>
-         GitHub: <a href="https://github.com/PutraWijaya03" target="_blank">PutraWijaya03</a>
-      </p>
-    </div>
-  </div>
+    <section class="card">
+      <h2><i class="fas fa-tools"></i> Keahlian</h2>
+      <div class="skills-container">
+        <span class="skill-tag">UI/UX Design (Figma)</span>
+        <span class="skill-tag">Web Development (HTML/CSS)</span>
+        <span class="skill-tag">Analisis Data</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Microsoft Office (Word, Excel, PPT)</span>
+        <span class="skill-tag">Administrasi Digital</span>
+        <span class="skill-tag">Canva</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><i class="fas fa-envelope-open-text"></i> Kontak</h2>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <div><i class="fas fa-envelope" style="width: 25px; color: #004080;"></i> <a href="mailto:putrawijayatua@gmail.com">putrawijayatua@gmail.com</a></div>
+        <div><i class="fab fa-whatsapp" style="width: 25px; color: #004080;"></i> <a href="https://wa.me/6289524936199">+62 895-2493-6199</a></div>
+        <div><i class="fab fa-linkedin" style="width: 25px; color: #004080;"></i> <a href="https://www.linkedin.com/in/putra-wijaya-tua-tamba-266338220/" target="_blank">LinkedIn Profil</a></div>
+      </div>
+    </section>
+
+  </main>
 
   <footer>
-    &copy; 2025 Putra Wijaya Tua Tamba. All rights reserved.
+    <p>&copy; 2025 Putra Wijaya Tua Tamba. All rights reserved.</p>
   </footer>
-</body>
-</html>
 
+</body>
+          </html>
